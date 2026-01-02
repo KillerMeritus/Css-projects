@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Profile Card</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f2f5;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .card {
+      width: 450px;
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      display: flex;
+      flex-direction: row;
+      overflow: hidden;
+    }
+
+    .card img {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin: 20px;
+    }
+
+    .info {
+      flex: 1;
+      padding: 20px;
+    }
+
+    .info h2 {
+      font-size: 1.8rem;
+      font-weight: bold;
+      margin: 0 0 10px;
+    }
+
+    .info p {
+      font-size: 0.95rem;
+      color: #555;
+      margin-bottom: 20px;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 10px;
+    }
+
+    .buttons a {
+      text-decoration: none;
+      background: #007bff;
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    .buttons a:hover {
+      opacity: 0.85;
+    }
+
+    @media (max-width: 640px) {
+      .card {
+        flex-direction: column;
+        width: 70vw;
+        text-align: center;
+        align-items: center;
+      }
+
+      .card img {
+        margin: 20px auto 10px;
+        width: 120px;
+        height: 120px;
+      }
+
+      .buttons {
+        flex-direction: column;
+        width: 100%;
+      }
+
+      .buttons a {
+        display: block;
+        width: 90%;
+        margin: 5px auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img src="https://i.pinimg.com/564x/b2/92/3a/b2923a4d90f8e083e7f1cfac066edc3a.jpg" alt="Vivek Profile">
+    <div class="info">
+      <h2>Vivek Sarathe</h2>
+      <p>First-year student at Scaler School of Technology. Passionate about AI, startups, and innovation. Loves music, table tennis, chess, and cricket.</p>
+      <div class="buttons">
+        <a href="mailto:Senv9098@gmail.com">Contact</a>
+        <a href="#" target="_blank">Portfolio</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
